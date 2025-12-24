@@ -1,0 +1,28 @@
+{
+  "transcript": "चलने में नहीं हो रही है",
+  "risk_level": "LOW",
+  "suspected_diagnosis": "**वायरल फीवर**",
+  "question": "क्या आपको **गले में खराश** या **खाँसी** है?",
+  "triage_question": "क्या आपको चक्कर आ रहे हैं?",
+  "differential_diagnosis": [
+    {
+      "name": "**वायरल फीवर**",
+      "likelihood": "HIGH",
+      "why_considered": "**बुखार** और **चलने में कठिनाई नहीं**",
+      "rule_out": "अन्य **गंभीर लक्षणों** की अनुपस्थिति"
+    },
+    {
+      "name": "**सामान्य सर्दी**",
+      "likelihood": "MED",
+      "why_considered": "**बुखार**",
+      "rule_out": "**नाक बहना** या **छींकें** न आना"
+    },
+    {
+      "name": "**यूरिनरी ट्रैक्ट इन्फेक्शन**",
+      "likelihood": "LOW",
+      "why_considered": "**बुखार**",
+      "rule_out": "**पेशाब में जलन** या **दर्द** न होना"
+    }
+  ],
+  "recommendation": "**तरल पदार्थों का सेवन बढ़ाएँ**"
+}
